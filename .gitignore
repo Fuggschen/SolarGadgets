@@ -368,3 +368,8 @@ FodyWeavers.xsd
 References/
 SolarGadgets.UnityProject/Library/
 SolarGadgets.UnityProject/Assets/AssetBundles/
+
+# Unity needs .meta files to keep asset GUIDs, and models can be .obj
+!SolarGadgets.UnityProject/Assets/**/*.meta
+!SolarGadgets.UnityProject/Assets/*.meta
+!SolarGadgets.UnityProject/Assets/**/*.obj
